@@ -12,13 +12,13 @@ const SHOW_PARTNERS = true
 >
 
   <!-- ═══════════════════════════════════════════ HERO ═══════════════════════════════════════════ -->
-  <section id="hero" class="bg-surface-900 pt-24 pb-12 px-12 lg:pt-28 lg:pb-20 lg:px-20">
+  <section id="hero" class="bg-surface-900 pt-24 pb-12 px-6 md:px-12 lg:pt-28 lg:pb-20 lg:px-20">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-wrap lg:flex-row flex-col-reverse gap-1 lg:gap-12 items-center">
         <div class="flex-1 p-4">
           <h1 class="text-3xl md:text-5xl font-bold text-white mb-4 leading-tight">
             <span class="text-primary">AI agents</span> in production.<br>
-            Your team <span class="text-primary">confident with AI</span>.
+            <span class="text-primary">Your team</span> confident with AI.
           </h1>
           <ul class="list-none flex flex-col gap-4 mt-8">
             <li class="flex items-center gap-2">
@@ -143,36 +143,54 @@ const SHOW_PARTNERS = true
 
 
   <!-- ═══════════════════════════════════════════ THE FORK ═══════════════════════════════════════════ -->
-  <section id="whatweneed" class="bg-white px-6 md:px-12 lg:px-20 py-20">
+  <section id="whatweneed" class="bg-surface-900 px-6 md:px-12 lg:px-20 py-20">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-4xl md:text-5xl font-semibold text-center leading-tight mb-4">
-        What do you need?
+      <h2 class="text-4xl md:text-5xl font-semibold text-white text-center leading-tight mb-4">
+        What are you looking for?
       </h2>
-      <p class="text-xl text-surface-600 text-center mb-12">
-        Two ways forward. Most businesses need both.
-      </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <a href="/implementations" class="group p-10 bg-surface-50 rounded-xl border border-surface-100 hover:border-primary-300 hover:shadow-md transition-all no-underline">
-          <span class="w-14 h-14 bg-surface-900 flex items-center justify-center rounded-lg mb-6">
+      <div class="relative grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-16 mt-16">
+
+        <!-- OR divider (desktop) -->
+        <div class="hidden md:flex absolute left-1/2 top-0 bottom-0 -translate-x-1/2 flex-col items-center justify-center z-10">
+          <div class="w-px bg-surface-700 flex-1"></div>
+          <span class="w-10 h-10 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center my-3">OR</span>
+          <div class="w-px bg-surface-700 flex-1"></div>
+        </div>
+
+        <a href="/implementations" class="group relative p-10 md:p-12 bg-white rounded-2xl border-2 border-surface-200 cursor-pointer transition-all duration-200 hover:border-primary-500 hover:shadow-2xl hover:-translate-y-1 no-underline">
+          <span class="w-14 h-14 bg-surface-900 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary-600 transition-colors">
             <svg class="text-white w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
           </span>
-          <h3 class="text-surface-900 text-2xl font-semibold leading-tight mb-4 group-hover:text-primary transition-colors">AI implemented for you</h3>
-          <p class="text-surface-600 text-lg leading-relaxed mb-6">
+          <h3 class="text-surface-900 text-2xl font-semibold leading-tight mb-4 group-hover:text-primary transition-colors">AI agents implemented for you</h3>
+          <p class="text-surface-600 text-lg leading-relaxed mb-8">
             ChatGPT and Claude integrations, MCP servers, in-house AI agents. Production experiments that prove the technology belongs in your business.
           </p>
-          <span class="text-primary font-medium">See how it works &rarr;</span>
+          <span class="inline-flex items-center gap-2 px-6 py-3 bg-primary-600 text-white font-semibold rounded-full text-base group-hover:bg-primary-700 transition-colors">
+            I'm looking for implementation
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </span>
         </a>
 
-        <a href="/training" class="group p-10 bg-surface-50 rounded-xl border border-surface-100 hover:border-primary-300 hover:shadow-md transition-all no-underline">
-          <span class="w-14 h-14 bg-surface-900 flex items-center justify-center rounded-lg mb-6">
+        <!-- OR divider (mobile) -->
+        <div class="md:hidden flex items-center gap-4">
+          <div class="flex-1 h-px bg-surface-700"></div>
+          <span class="text-surface-400 text-sm font-bold">OR</span>
+          <div class="flex-1 h-px bg-surface-700"></div>
+        </div>
+
+        <a href="/training" class="group relative p-10 md:p-12 bg-white rounded-2xl border-2 border-surface-200 cursor-pointer transition-all duration-200 hover:border-primary-500 hover:shadow-2xl hover:-translate-y-1 no-underline">
+          <span class="w-14 h-14 bg-surface-900 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary-600 transition-colors">
             <svg class="text-white w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </span>
           <h3 class="text-surface-900 text-2xl font-semibold leading-tight mb-4 group-hover:text-primary transition-colors">Your team confident with AI</h3>
-          <p class="text-surface-600 text-lg leading-relaxed mb-6">
+          <p class="text-surface-600 text-lg leading-relaxed mb-8">
             Hands-on training that gets your people using AI tools, building with AI, and deploying their own agents. Technical and non-technical.
           </p>
-          <span class="text-primary font-medium">See how it works &rarr;</span>
+          <span class="inline-flex items-center gap-2 px-6 py-3 bg-primary-600 text-white font-semibold rounded-full text-base group-hover:bg-primary-700 transition-colors">
+            I'm looking for training
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </span>
         </a>
       </div>
     </div>
@@ -230,6 +248,28 @@ const SHOW_PARTNERS = true
   </section>
 
 
+  <!-- ═══════════════════════════════════════════ WHY LOPE ═══════════════════════════════════════════ -->
+  <section class="bg-surface-900 px-6 md:px-12 lg:px-20 py-16">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-surface-500 text-sm font-medium tracking-wide uppercase mb-4">Why "Lope"?</p>
+      <p class="text-2xl text-surface-300 leading-relaxed mb-8">
+        (The) <span class="text-accent font-semibold">L</span>ove <span class="text-accent font-semibold">o</span>f <span class="text-accent font-semibold">P</span>rompt <span class="text-accent font-semibold">E</span>ngineering.
+      </p>
+      <div class="text-left max-w-2xl mx-auto flex flex-col gap-4">
+        <p class="text-surface-400 leading-relaxed">
+          A good prompt isn't just a technical instruction. LLMs trained on human language, so prompts are reflections of how people actually think and communicate. Understanding humans, understanding language, and understanding the technology all feed into the same craft.
+        </p>
+        <p class="text-surface-400 leading-relaxed">
+          Then there are the stakeholders. Every prompt carries the weight of technical requirements, commercial goals, brand voice, legal constraints, and more. They all need representing. Weaving those considerations together into something that actually works. That's prompt engineering. That's the craft I keep coming back to.
+        </p>
+        <p class="text-surface-500 text-sm mt-2">
+          (Technically, "context engineering" is the more precise term. But "prompt engineer" is the one people recognise.)
+        </p>
+      </div>
+    </div>
+  </section>
+
+
   <!-- ═══════════════════════════════════════════ PARTNERS ═══════════════════════════════════════════ -->
   {SHOW_PARTNERS && (
   <section id="partners" class="bg-primary px-6 py-20 md:px-12 lg:px-20">
@@ -248,7 +288,7 @@ const SHOW_PARTNERS = true
   )}
 
 
-  <ContactCTA />
+  <ContactCTA email="connect@lope.works" />
 
 
   <style>

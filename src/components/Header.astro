@@ -1,38 +1,159 @@
 ---
 interface Props {
   darkHero?: boolean;
+  currentPath?: string;
 }
-const { darkHero = true } = Astro.props;
+const { darkHero = true, currentPath = '/' } = Astro.props;
+
+const navLinks = [
+  { href: '/implementations', label: 'Implementation' },
+  { href: '/training', label: 'Training' },
+];
 ---
 
 <header id="site-header" class:list={["fixed top-0 left-0 right-0 z-50 transition-all duration-300", darkHero ? "bg-transparent" : "bg-white/95 border-b border-gray-100 shadow-sm"]}>
   <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-    <a href="/" class="flex items-center gap-2 no-underline">
-      <span id="wordmark" class:list={["text-xl font-extrabold tracking-tight transition-colors duration-300", darkHero ? "text-white" : "text-surface-900"]}>LOPE</span>
+    <a href="/" class="flex items-center no-underline">
+      <img id="logo-dark" src="/Lope logo dark.svg" alt="LOPE" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-100" : "opacity-0 absolute"]} />
+      <img id="logo-light" src="/Lope logo light.svg" alt="LOPE" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-0 absolute" : "opacity-100"]} />
     </a>
-    <a href="/#contact" class="inline-flex items-center px-5 py-2.5 bg-primary text-white font-medium rounded-full text-sm hover:bg-primary-600 transition-colors cursor-pointer">
-      Let's talk
-    </a>
+    <nav class="flex items-center gap-6">
+      {navLinks.map(link => (
+        <a
+          href={link.href}
+          id={`nav-${link.label.toLowerCase()}`}
+          class:list={[
+            "hidden md:inline-block text-sm font-medium no-underline transition-colors duration-300",
+            link.href === currentPath ? "nav-current" : "",
+            link.href === currentPath
+              ? (darkHero ? "text-white" : "text-surface-900")
+              : (darkHero ? "text-surface-400 hover:text-white" : "text-surface-500 hover:text-surface-900"),
+          ]}
+        >
+          {link.label}
+        </a>
+      ))}
+      <a href="#contact" class="hidden md:inline-flex items-center px-5 py-2.5 bg-primary text-white font-medium rounded-full text-sm hover:bg-primary-600 transition-colors cursor-pointer">
+        Let's talk
+      </a>
+
+      <!-- Mobile hamburger -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="md:hidden flex items-center justify-center w-10 h-10 rounded-lg"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg id="hamburger-icon" class:list={["w-6 h-6", darkHero ? "text-white" : "text-surface-900"]} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="close-icon" class:list={["w-6 h-6 hidden", darkHero ? "text-white" : "text-surface-900"]} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </nav>
+
+    <!-- Mobile menu panel -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white border-b border-surface-200 shadow-lg">
+      <div class="flex flex-col px-6 py-4 gap-1">
+        {navLinks.map(link => (
+          <a
+            href={link.href}
+            class:list={[
+              "mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium no-underline transition-colors",
+              link.href === currentPath
+                ? "text-primary bg-primary-50"
+                : "text-surface-700 hover:bg-surface-50 hover:text-surface-900",
+            ]}
+          >
+            {link.label}
+          </a>
+        ))}
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 mt-2 bg-primary text-white font-medium rounded-full text-base text-center hover:bg-primary-600 transition-colors no-underline">
+          Let's talk
+        </a>
+      </div>
+    </div>
   </div>
 </header>
 
-{darkHero && (
 <script>
   const header = document.getElementById('site-header')!;
-  const wordmark = document.getElementById('wordmark')!;
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY > 50;
-    if (scrolled) {
-      header.classList.add('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
-      header.classList.remove('bg-transparent');
-      wordmark.classList.add('text-surface-900');
-      wordmark.classList.remove('text-white');
-    } else {
-      header.classList.remove('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
-      header.classList.add('bg-transparent');
-      wordmark.classList.remove('text-surface-900');
-      wordmark.classList.add('text-white');
-    }
-  }, { passive: true });
+  const logoDark = document.getElementById('logo-dark')!;
+  const logoLight = document.getElementById('logo-light')!;
+  const hamburgerIcon = document.getElementById('hamburger-icon')!;
+  const closeIcon = document.getElementById('close-icon')!;
+  const menuBtn = document.getElementById('mobile-menu-btn')!;
+  const mobileMenu = document.getElementById('mobile-menu')!;
+  const navLinks = document.querySelectorAll<HTMLAnchorElement>('#site-header nav a[id^="nav-"]');
+  const isDarkHero = header.classList.contains('bg-transparent');
+
+  // Mobile menu toggle
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    hamburgerIcon.classList.toggle('hidden');
+    closeIcon.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    menuBtn.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
+  });
+
+  // Close mobile menu on link click
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      hamburgerIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Open menu');
+    });
+  });
+
+  // Scroll handling (logo swap + nav colours)
+  if (isDarkHero) {
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 50;
+      if (scrolled) {
+        header.classList.add('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
+        header.classList.remove('bg-transparent');
+        logoDark.classList.add('opacity-0', 'absolute');
+        logoDark.classList.remove('opacity-100');
+        logoLight.classList.add('opacity-100');
+        logoLight.classList.remove('opacity-0', 'absolute');
+        hamburgerIcon.classList.add('text-surface-900');
+        hamburgerIcon.classList.remove('text-white');
+        closeIcon.classList.add('text-surface-900');
+        closeIcon.classList.remove('text-white');
+        navLinks.forEach(link => {
+          const isCurrent = link.classList.contains('nav-current');
+          if (isCurrent) {
+            link.classList.add('text-surface-900');
+            link.classList.remove('text-white');
+          } else {
+            link.classList.add('text-surface-500', 'hover:text-surface-900');
+            link.classList.remove('text-surface-400', 'hover:text-white');
+          }
+        });
+      } else {
+        header.classList.remove('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
+        header.classList.add('bg-transparent');
+        logoDark.classList.remove('opacity-0', 'absolute');
+        logoDark.classList.add('opacity-100');
+        logoLight.classList.remove('opacity-100');
+        logoLight.classList.add('opacity-0', 'absolute');
+        hamburgerIcon.classList.remove('text-surface-900');
+        hamburgerIcon.classList.add('text-white');
+        closeIcon.classList.remove('text-surface-900');
+        closeIcon.classList.add('text-white');
+        navLinks.forEach(link => {
+          const isCurrent = link.classList.contains('nav-current');
+          if (isCurrent) {
+            link.classList.remove('text-surface-900');
+            link.classList.add('text-white');
+          } else {
+            link.classList.remove('text-surface-500', 'hover:text-surface-900');
+            link.classList.add('text-surface-400', 'hover:text-white');
+          }
+        });
+      }
+    }, { passive: true });
+  }
 </script>
-)}

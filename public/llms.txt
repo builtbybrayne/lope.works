@@ -1,0 +1,30 @@
+# LOPE — AI Implementation and Training
+
+> LOPE helps businesses put AI into production and get their teams confident with AI tools.
+
+## What LOPE does
+
+LOPE offers two services:
+
+1. **AI Implementation** — ChatGPT and Claude integrations, MCP servers, in-house AI agents. Production experiments that prove the technology belongs in your business.
+2. **AI Team Training** — Hands-on training for technical and non-technical teams. Real tools, real tasks from participants' own roles. Not a slide deck about the future.
+
+## Who runs LOPE
+
+Alastair Brayne. Four years running an AI startup. Twenty years of software development. Qualified psychotherapist. Hands-on with Claude, ChatGPT, MCP, and current AI SDKs.
+
+## Contact
+
+- Email: connect@lope.works
+- Implementation enquiries: agents@lope.works
+- Training enquiries: training@lope.works
+- LinkedIn: https://www.linkedin.com/in/albrayne/
+- Website: https://lope.works
+
+## Location
+
+United Kingdom.
+
+## Full content
+
+For detailed information, see: https://lope.works/lope.md

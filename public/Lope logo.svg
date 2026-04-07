@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2000 1362" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g id="Logo" transform="matrix(1.924242,0,0,1.953534,0,0)">
+        <rect x="0" y="0" width="1039.37" height="696.85" style="fill:url(#_Radial1);"/>
+        <g transform="matrix(0.29296,0,0,0.511893,-88.938113,-81.285406)">
+            <g transform="matrix(1.773913,0,0,1,-203.754331,42.954264)">
+                <text x="440.167px" y="1079.833px" style="font-family:'ApfelGrotezk-Satt', 'Apfel Grotezk';font-weight:900;font-size:833.333px;fill:white;">L</text>
+                <text x="815.167px" y="1079.833px" style="font-family:'ApfelGrotezk-Satt', 'Apfel Grotezk';font-weight:900;font-size:833.333px;fill:rgb(238,105,34);">o</text>
+                <g transform="matrix(833.333333,0,0,833.333333,2131.833333,1079.833333)">
+                </g>
+                <text x="1213.5px" y="1079.833px" style="font-family:'ApfelGrotezk-Satt', 'Apfel Grotezk';font-weight:900;font-size:833.333px;fill:white;">P<tspan x="1671.833px " y="1079.833px ">E</tspan></text>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <radialGradient id="_Radial1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(97,405,-405,97,398,110)"><stop offset="0" style="stop-color:rgb(14,23,42);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(10,15,22);stop-opacity:1"/></radialGradient>
+    </defs>
+</svg>

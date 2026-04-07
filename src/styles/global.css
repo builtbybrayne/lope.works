@@ -30,10 +30,14 @@
 
   --color-primary: var(--color-primary-500);
   --color-primary-contrast: #ffffff;
+
+  --color-accent: rgb(238, 105, 33);
+  --color-accent-light: rgba(238, 105, 33, 0.15);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -52,4 +56,16 @@ body {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border-width: 0;
+}
+
+/* Focus-visible for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Remove outline for mouse clicks */
+:focus:not(:focus-visible) {
+  outline: none;
 }
