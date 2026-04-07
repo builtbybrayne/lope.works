@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lope-dev",
+      "runtimeExecutable": "/Users/al/.nvm/versions/node/v23.10.0/bin/node",
+      "runtimeArgs": ["node_modules/.bin/astro", "dev"],
+      "env": { "PATH": "/Users/al/.nvm/versions/node/v23.10.0/bin:/usr/bin:/bin" },
+      "port": 4322,
+      "autoPort": true
+    }
+  ]
+}

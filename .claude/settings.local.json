@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(source ~/.zshrc)",
+      "Bash(export PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\")",
+      "Read(//private/tmp/**)",
+      "Bash(rm -rf lope_astro)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

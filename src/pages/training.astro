@@ -1,0 +1,167 @@
+---
+import Base from '../layouts/Base.astro'
+import ContactCTA from '../components/ContactCTA.astro'
+---
+
+<Base
+  title="AI Team Training — LOPE"
+  description="Hands-on AI training for technical and non-technical teams. Real tools, real tasks. Not a slide deck about the future."
+  canonicalPath="/training"
+>
+
+  <!-- HERO -->
+  <section class="bg-surface-900 pt-24 pb-16 px-6 md:px-12 lg:px-20">
+    <div class="max-w-4xl mx-auto">
+      <a href="/" class="text-primary text-sm font-medium hover:underline">&larr; Back to LOPE</a>
+      <h1 class="text-3xl md:text-5xl font-bold text-white mt-6 mb-6 leading-tight">
+        Your team, confident with AI.
+      </h1>
+      <p class="text-lg text-gray-400 leading-relaxed max-w-2xl">
+        Practical, no-hype training that gets your existing team working with AI tools in their own roles. Keyboards out, real tasks. Whether they write code or not.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- THE GAP -->
+  <section class="bg-surface-50 px-6 md:px-12 lg:px-20 py-20">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-semibold text-surface-900 mb-8">The gap</h2>
+      <div class="flex flex-col gap-6">
+        <p class="text-lg text-surface-600 leading-relaxed">
+          84% of the world has never used AI. Most of the remaining 16% tried a free chatbot once and bounced off the blank prompt box.
+        </p>
+        <p class="text-lg text-surface-600 leading-relaxed">
+          Meanwhile, some of your technical staff are experimenting informally. Nobody owns the process. The non-technical people haven't started. And nobody's speaking the same language about what AI can actually do for the business.
+        </p>
+        <p class="text-lg text-surface-700 font-medium">
+          The training adapts to both groups. Same direction, different depth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SHARED FOUNDATION -->
+  <section class="bg-white px-6 md:px-12 lg:px-20 py-20">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-semibold text-surface-900 mb-4">Everyone starts here</h2>
+      <p class="text-surface-600 mb-8">These modules work for both audiences. The whole team does them together.</p>
+
+      <div class="flex flex-col gap-8">
+        <div class="p-6 bg-surface-50 rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">Where are you?</h3>
+          <p class="text-surface-600 leading-relaxed">Quick orientation using real adoption data. Most teams are further ahead than they think. We establish a baseline so the rest of the session builds on what people already know.</p>
+        </div>
+        <div class="p-6 bg-surface-50 rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">The 80% you're not using</h3>
+          <p class="text-surface-600 leading-relaxed">Hands-on with a real task from the room. Context-giving, prompt iteration, system configurations. The difference between a vague chatbot answer and a genuinely useful one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- NON-TECHNICAL TEAMS -->
+  <section id="non-technical" class="bg-surface-50 px-6 md:px-12 lg:px-20 py-20">
+    <div class="max-w-4xl mx-auto">
+      <div class="px-4 py-2 bg-primary-50 rounded-full border border-primary-100 flex items-center gap-2 w-fit mb-6">
+        <svg class="text-primary-700 w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <span class="text-primary-700 font-medium leading-normal">Non-technical teams</span>
+      </div>
+      <h2 class="text-3xl font-semibold text-surface-900 mb-4">AI without code</h2>
+      <p class="text-lg text-surface-600 leading-relaxed mb-8">
+        Ops, finance, marketing, HR. Your team doesn't need to write code to get serious value from AI. They need someone to show them the tools and get out of the way.
+      </p>
+
+      <div class="flex flex-col gap-6">
+        <div class="p-6 bg-white rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">Not just for techies</h3>
+          <p class="text-surface-600 leading-relaxed">Claude in Excel. Browser-based AI workflows. Tools built for people who don't write code but do real, complex work every day. This is where the biggest unlock happens for non-technical teams.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">What they walk away with</h3>
+          <ul class="flex flex-col gap-3 mt-3">
+            {["Hands-on experience with real tasks from their own work", "Configured AI tools they can use immediately", "Understanding of what's possible without writing code", "Data governance checklist in plain language", "Confidence. Not theory."].map(item => (
+              <li class="flex items-start gap-3">
+                <svg class="text-primary w-5 h-5 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span class="text-surface-600">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TECHNICAL TEAMS -->
+  <section id="technical" class="bg-white px-6 md:px-12 lg:px-20 py-20">
+    <div class="max-w-4xl mx-auto">
+      <div class="px-4 py-2 bg-primary-50 rounded-full border border-primary-100 flex items-center gap-2 w-fit mb-6">
+        <svg class="text-primary-700 w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span class="text-primary-700 font-medium leading-normal">Technical teams</span>
+      </div>
+      <h2 class="text-3xl font-semibold text-surface-900 mb-4">Structure for teams already building</h2>
+      <p class="text-lg text-surface-600 leading-relaxed mb-8">
+        Your devs have probably been experimenting already. The question is whether that experimentation is structured, reviewed, and heading somewhere useful.
+      </p>
+
+      <div class="flex flex-col gap-6">
+        <div class="p-6 bg-surface-50 rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">The prompt engineer's not in the room</h3>
+          <p class="text-surface-600 leading-relaxed">Paired exercise. One person writes a prompt, hands it to someone else to execute. What gets lost? What assumptions were invisible? Prompts are instructions, and instructions need the same discipline as code.</p>
+        </div>
+        <div class="p-6 bg-surface-50 rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">Production discipline</h3>
+          <p class="text-surface-600 leading-relaxed">Pull request discipline for AI-generated code. Worktrees and sandboxing. Code review requirements. How to trust what the model produces without blindly shipping it.</p>
+        </div>
+        <div class="p-6 bg-surface-50 rounded-xl border border-surface-100">
+          <h3 class="text-surface-900 text-lg font-semibold mb-2">What they walk away with</h3>
+          <ul class="flex flex-col gap-3 mt-3">
+            {["Shared team understanding of when and how to use AI in their workflow", "Prompt engineering skills grounded in real experience", "Code review practices for AI-generated output", "Understanding of the actors model: who your prompts are really speaking to", "Production-grade habits, not demo-grade excitement"].map(item => (
+              <li class="flex items-start gap-3">
+                <svg class="text-primary w-5 h-5 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span class="text-surface-600">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SHARED CLOSER -->
+  <section class="bg-surface-50 px-6 md:px-12 lg:px-20 py-20">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-semibold text-surface-900 mb-4">Everyone finishes together</h2>
+
+      <div class="p-6 bg-white rounded-xl border border-surface-100 mb-8">
+        <h3 class="text-surface-900 text-lg font-semibold mb-2">Your experiment toolkit</h3>
+        <p class="text-surface-600 leading-relaxed">Post-workshop scaffolding. How to run small experiments safely. Data and privacy basics. Buddy pairs across the technical/non-technical divide. Shared commitment to action.</p>
+      </div>
+
+      <h3 class="text-2xl font-semibold text-surface-900 mb-6">Format</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 bg-primary-50 rounded-xl border border-primary-100">
+          <h4 class="text-surface-900 text-lg font-semibold mb-2">Full programme</h4>
+          <p class="text-surface-600 leading-relaxed">~2.5 hours with a break. Joint sessions bookend the day. Parallel tracks in the middle if you have both audiences.</p>
+        </div>
+        <div class="p-6 bg-primary-50 rounded-xl border border-primary-100">
+          <h4 class="text-surface-900 text-lg font-semibold mb-2">Quick session</h4>
+          <p class="text-surface-600 leading-relaxed">~1 hour. Core modules only. Good as a taster or when time is tight.</p>
+        </div>
+      </div>
+      <div class="max-w-3xl mx-auto text-center py-12">
+        <p class="text-2xl md:text-3xl font-semibold text-surface-900 leading-snug">
+          Honest, outcome-focused, built around what your business actually needs.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <ContactCTA />
+
+</Base>

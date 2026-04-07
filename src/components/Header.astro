@@ -1,0 +1,38 @@
+---
+interface Props {
+  darkHero?: boolean;
+}
+const { darkHero = true } = Astro.props;
+---
+
+<header id="site-header" class:list={["fixed top-0 left-0 right-0 z-50 transition-all duration-300", darkHero ? "bg-transparent" : "bg-white/95 border-b border-gray-100 shadow-sm"]}>
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="/" class="flex items-center gap-2 no-underline">
+      <span id="wordmark" class:list={["text-xl font-extrabold tracking-tight transition-colors duration-300", darkHero ? "text-white" : "text-surface-900"]}>LOPE</span>
+    </a>
+    <a href="/#contact" class="inline-flex items-center px-5 py-2.5 bg-primary text-white font-medium rounded-full text-sm hover:bg-primary-600 transition-colors cursor-pointer">
+      Let's talk
+    </a>
+  </div>
+</header>
+
+{darkHero && (
+<script>
+  const header = document.getElementById('site-header')!;
+  const wordmark = document.getElementById('wordmark')!;
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY > 50;
+    if (scrolled) {
+      header.classList.add('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
+      header.classList.remove('bg-transparent');
+      wordmark.classList.add('text-surface-900');
+      wordmark.classList.remove('text-white');
+    } else {
+      header.classList.remove('bg-white/95', 'border-b', 'border-gray-100', 'shadow-sm');
+      header.classList.add('bg-transparent');
+      wordmark.classList.remove('text-surface-900');
+      wordmark.classList.add('text-white');
+    }
+  }, { passive: true });
+</script>
+)}
