@@ -14,8 +14,8 @@ const navLinks = [
 <header id="site-header" class:list={["fixed top-0 left-0 right-0 z-50 transition-all duration-300", darkHero ? "bg-transparent" : "bg-white/95 border-b border-gray-100 shadow-sm"]}>
   <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
     <a href="/" class="flex items-center no-underline">
-      <img id="logo-dark" src="/Lope logo dark.svg" alt="LOPE" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-100" : "opacity-0 absolute"]} />
-      <img id="logo-light" src="/Lope logo light.svg" alt="LOPE" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-0 absolute" : "opacity-100"]} />
+      <img id="logo-dark" src="/Lope logo dark.svg" alt="LOPE" width="75" height="32" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-100" : "opacity-0 absolute"]} />
+      <img id="logo-light" src="/Lope logo light.svg" alt="LOPE" width="75" height="32" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-0 absolute" : "opacity-100"]} />
     </a>
     <nav class="flex items-center gap-6">
       {navLinks.map(link => (
@@ -33,7 +33,7 @@ const navLinks = [
           {link.label}
         </a>
       ))}
-      <a href="#contact" class="hidden md:inline-flex items-center px-5 py-2.5 bg-primary text-white font-medium rounded-full text-sm hover:bg-primary-600 transition-colors cursor-pointer">
+      <a href="#contact" class="hidden md:inline-flex items-center px-5 py-2.5 bg-primary-600 text-white font-medium rounded-full text-sm hover:bg-primary-700 transition-colors cursor-pointer">
         Let's talk
       </a>
 
@@ -67,7 +67,7 @@ const navLinks = [
             {link.label}
           </a>
         ))}
-        <a href="#contact" class="mobile-nav-link block px-4 py-3 mt-2 bg-primary text-white font-medium rounded-full text-base text-center hover:bg-primary-600 transition-colors no-underline">
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 mt-2 bg-primary-600 text-white font-medium rounded-full text-base text-center hover:bg-primary-700 transition-colors no-underline">
           Let's talk
         </a>
       </div>

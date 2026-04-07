@@ -10,7 +10,21 @@
       "Bash(npm run:*)",
       "mcp__Claude_Preview__preview_start",
       "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx astro add sitemap -y)",
-      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npm run build)"
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npm run build)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" which lighthouse)",
+      "Bash(npx lighthouse:*)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse --version)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" node -e \":*)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/training --output=json --output-path=/tmp/lh-training.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/implementations --output=json --output-path=/tmp/lh-impl.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home2.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/training --output=json --output-path=/tmp/lh-training2.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home3.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/training --output=json --output-path=/tmp/lh-training3.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home4.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home5.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)",
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/implementations --output=json --output-path=/tmp/lh-impl2.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)"
     ]
   }
 }
