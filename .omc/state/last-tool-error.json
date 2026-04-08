@@ -1,0 +1,7 @@
+{
+  "tool_name": "mcp__Claude_Preview__preview_eval",
+  "tool_input_preview": "{\"serverId\":\"66ac5860-e6a4-4728-9e56-eb5bd2e249ab\",\"expression\":\"window.location.href = 'http://localhost:4322/implementations'\"}",
+  "error": "Server not found. No running servers for this workspace.",
+  "timestamp": "2026-04-08T13:05:34.920Z",
+  "retry_count": 1
+}

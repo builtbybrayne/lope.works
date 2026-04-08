@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775653447063,
+  "projectRoot": "/Users/al/Studio/projects/lope_website",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": ">=22.12.0",
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "astro",
+        "version": "6.1.4",
+        "category": "fullstack"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": "Node.js 22.12.0"
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "astro dev",
+      "build": "astro build",
+      "preview": "astro preview",
+      "astro": "astro"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 19,
+      "lastAccessed": 1775653447027,
+      "keyFiles": [
+        "404.html",
+        "Lope logo dark.png",
+        "Lope logo dark.svg",
+        "Lope logo light.png",
+        "Lope logo light.svg"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 16,
+      "lastAccessed": 1775653447027,
+      "keyFiles": [
+        "Lope logo dark.png",
+        "Lope logo dark.svg",
+        "Lope logo light.png",
+        "Lope logo light.svg",
+        "Lope logo.png"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1775653447027,
+      "keyFiles": []
+    },
+    "src/components": {
+      "path": "src/components",
+      "purpose": "UI components",
+      "fileCount": 3,
+      "lastAccessed": 1775653447028,
+      "keyFiles": [
+        "ContactCTA.astro",
+        "Footer.astro",
+        "Header.astro"
+      ]
+    },
+    "src/pages": {
+      "path": "src/pages",
+      "purpose": "Page components",
+      "fileCount": 5,
+      "lastAccessed": 1775653447028,
+      "keyFiles": [
+        "404.astro",
+        "implementations.astro",
+        "index.astro"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/pages/implementations.astro",
+      "accessCount": 6,
+      "lastAccessed": 1775653883934,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/index.astro",
+      "accessCount": 4,
+      "lastAccessed": 1775653875837,
+      "type": "directory"
+    },
+    {
+      "path": "src/components/Header.astro",
+      "accessCount": 2,
+      "lastAccessed": 1775653481679,
+      "type": "file"
+    },
+    {
+      "path": "src/components/Footer.astro",
+      "accessCount": 2,
+      "lastAccessed": 1775653487201,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
