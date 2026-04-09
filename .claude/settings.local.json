@@ -24,7 +24,12 @@
       "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/training --output=json --output-path=/tmp/lh-training3.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=performance,accessibility,best-practices,seo)",
       "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home4.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)",
       "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/ --output=json --output-path=/tmp/lh-home5.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)",
-      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/implementations --output=json --output-path=/tmp/lh-impl2.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)"
+      "Bash(PATH=\"/Users/al/.nvm/versions/node/v23.10.0/bin:$PATH\" npx lighthouse http://localhost:4322/implementations --output=json --output-path=/tmp/lh-impl2.json --chrome-flags=\"--headless --no-sandbox\" --only-categories=accessibility,seo)",
+      "Bash(npm ls:*)",
+      "Bash(node /Users/al/.claude/skills/generate-favicons/scripts/generate-favicons.mjs /Users/al/Studio/projects/lope_website/assets/lope_favicon.svg /Users/al/Studio/projects/lope_website/public/)",
+      "Bash(node /Users/al/.claude/skills/generate-favicons/scripts/generate-favicons.mjs ./assets/lope_favicon.svg ./public/)",
+      "Bash(cp /Users/al/.claude/skills/generate-favicons/scripts/generate-favicons.mjs /Users/al/Studio/projects/lope_website/)",
+      "Bash(node /Users/al/Studio/projects/lope_website/generate-favicons.mjs ./assets/lope_favicon.svg ./public/)"
     ]
   }
 }

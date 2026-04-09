@@ -130,6 +130,18 @@
       "type": "directory"
     },
     {
+      "path": "src/pages/og-image.astro",
+      "accessCount": 3,
+      "lastAccessed": 1775686114594,
+      "type": "file"
+    },
+    {
+      "path": "src/layouts/Base.astro",
+      "accessCount": 3,
+      "lastAccessed": 1775694354464,
+      "type": "file"
+    },
+    {
       "path": "src/components/Header.astro",
       "accessCount": 2,
       "lastAccessed": 1775653481679,
@@ -139,6 +151,30 @@
       "path": "src/components/Footer.astro",
       "accessCount": 2,
       "lastAccessed": 1775653487201,
+      "type": "file"
+    },
+    {
+      "path": "public/og-template.html",
+      "accessCount": 2,
+      "lastAccessed": 1775686118887,
+      "type": "file"
+    },
+    {
+      "path": "src/styles/global.css",
+      "accessCount": 1,
+      "lastAccessed": 1775654452754,
+      "type": "file"
+    },
+    {
+      "path": "public/lope-palette.svg",
+      "accessCount": 1,
+      "lastAccessed": 1775654498544,
+      "type": "file"
+    },
+    {
+      "path": "assets/favicons/code.txt",
+      "accessCount": 1,
+      "lastAccessed": 1775691822790,
       "type": "file"
     }
   ],
