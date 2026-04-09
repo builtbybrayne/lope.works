@@ -11,6 +11,8 @@ const {
   formName = "contact",
   showSampleRequest = false,
 } = Astro.props;
+
+const actionUrl = `${Astro.url.pathname}?submitted#contact`;
 ---
 
 <section id="contact" class="bg-surface-50 px-6 py-20 md:px-12 lg:px-20">
@@ -19,10 +21,20 @@ const {
       {heading}
     </h2>
 
-    <!-- Netlify form -->
+    <div id={`${formName}-confirmation`} class="text-center py-8 hidden">
+      <p class="text-5xl mb-6">&#10003;</p>
+      <h3 class="text-2xl font-bold text-surface-900 mb-4">Message sent</h3>
+      <p class="text-lg text-surface-600 mb-10">Thanks for getting in touch. I'll get back to you shortly.</p>
+      <a href={Astro.url.pathname} class="inline-flex items-center gap-2 px-8 py-3 bg-primary-600 text-white font-medium rounded-full text-base hover:bg-primary-700 transition-colors">
+        Send another message
+      </a>
+    </div>
+
+    <div id={`${formName}-form-wrap`}>
     <form
       name={formName}
       method="POST"
+      action={actionUrl}
       data-netlify="true"
       netlify-honeypot="bot-field"
       class="flex flex-col gap-4"
@@ -92,5 +104,13 @@ const {
         LinkedIn
       </a>
     </div>
+    </div>
   </div>
 </section>
+
+<script is:inline>
+  if (new URLSearchParams(window.location.search).has('submitted')) {
+    document.querySelectorAll('[id$="-confirmation"]').forEach(el => el.classList.remove('hidden'));
+    document.querySelectorAll('[id$="-form-wrap"]').forEach(el => el.classList.add('hidden'));
+  }
+</script>

@@ -118,6 +118,12 @@
   },
   "hotPaths": [
     {
+      "path": "src/components/ContactCTA.astro",
+      "accessCount": 11,
+      "lastAccessed": 1775696440915,
+      "type": "file"
+    },
+    {
       "path": "src/pages/implementations.astro",
       "accessCount": 6,
       "lastAccessed": 1775653883934,
@@ -125,8 +131,8 @@
     },
     {
       "path": "src/pages/index.astro",
-      "accessCount": 4,
-      "lastAccessed": 1775653875837,
+      "accessCount": 6,
+      "lastAccessed": 1775696315216,
       "type": "directory"
     },
     {
@@ -175,6 +181,18 @@
       "path": "assets/favicons/code.txt",
       "accessCount": 1,
       "lastAccessed": 1775691822790,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/thank-you.astro",
+      "accessCount": 1,
+      "lastAccessed": 1775696196057,
+      "type": "file"
+    },
+    {
+      "path": "src/pages/training.astro",
+      "accessCount": 1,
+      "lastAccessed": 1775696315750,
       "type": "file"
     }
   ],
