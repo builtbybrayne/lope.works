@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1775653447063,
+  "lastScanned": 1775740268467,
   "projectRoot": "/Users/al/Studio/projects/lope_website",
   "techStack": {
     "languages": [
@@ -53,6 +53,7 @@
     "isMonorepo": false,
     "workspaces": [],
     "mainDirectories": [
+      "assets",
       "public",
       "src"
     ],
@@ -60,11 +61,20 @@
   },
   "customNotes": [],
   "directoryMap": {
+    "assets": {
+      "path": "assets",
+      "purpose": "Static assets",
+      "fileCount": 1,
+      "lastAccessed": 1775740268397,
+      "keyFiles": [
+        "Lope_favicon.svg"
+      ]
+    },
     "dist": {
       "path": "dist",
       "purpose": "Distribution/build output",
-      "fileCount": 19,
-      "lastAccessed": 1775653447027,
+      "fileCount": 44,
+      "lastAccessed": 1775740268404,
       "keyFiles": [
         "404.html",
         "Lope logo dark.png",
@@ -76,8 +86,8 @@
     "public": {
       "path": "public",
       "purpose": "Public files",
-      "fileCount": 16,
-      "lastAccessed": 1775653447027,
+      "fileCount": 40,
+      "lastAccessed": 1775740268405,
       "keyFiles": [
         "Lope logo dark.png",
         "Lope logo dark.svg",
@@ -90,14 +100,14 @@
       "path": "src",
       "purpose": "Source code",
       "fileCount": 0,
-      "lastAccessed": 1775653447027,
+      "lastAccessed": 1775740268406,
       "keyFiles": []
     },
     "src/components": {
       "path": "src/components",
       "purpose": "UI components",
       "fileCount": 3,
-      "lastAccessed": 1775653447028,
+      "lastAccessed": 1775740268408,
       "keyFiles": [
         "ContactCTA.astro",
         "Footer.astro",
@@ -107,8 +117,8 @@
     "src/pages": {
       "path": "src/pages",
       "purpose": "Page components",
-      "fileCount": 5,
-      "lastAccessed": 1775653447028,
+      "fileCount": 6,
+      "lastAccessed": 1775740268408,
       "keyFiles": [
         "404.astro",
         "implementations.astro",
@@ -118,81 +128,27 @@
   },
   "hotPaths": [
     {
-      "path": "src/components/ContactCTA.astro",
-      "accessCount": 11,
-      "lastAccessed": 1775696440915,
-      "type": "file"
-    },
-    {
-      "path": "src/pages/implementations.astro",
-      "accessCount": 6,
-      "lastAccessed": 1775653883934,
-      "type": "file"
-    },
-    {
       "path": "src/pages/index.astro",
-      "accessCount": 6,
-      "lastAccessed": 1775696315216,
+      "accessCount": 13,
+      "lastAccessed": 1775742562165,
       "type": "directory"
-    },
-    {
-      "path": "src/pages/og-image.astro",
-      "accessCount": 3,
-      "lastAccessed": 1775686114594,
-      "type": "file"
-    },
-    {
-      "path": "src/layouts/Base.astro",
-      "accessCount": 3,
-      "lastAccessed": 1775694354464,
-      "type": "file"
-    },
-    {
-      "path": "src/components/Header.astro",
-      "accessCount": 2,
-      "lastAccessed": 1775653481679,
-      "type": "file"
     },
     {
       "path": "src/components/Footer.astro",
       "accessCount": 2,
-      "lastAccessed": 1775653487201,
+      "lastAccessed": 1775741902843,
       "type": "file"
     },
     {
       "path": "public/og-template.html",
-      "accessCount": 2,
-      "lastAccessed": 1775686118887,
+      "accessCount": 1,
+      "lastAccessed": 1775740322575,
       "type": "file"
     },
     {
-      "path": "src/styles/global.css",
+      "path": "src/components/Header.astro",
       "accessCount": 1,
-      "lastAccessed": 1775654452754,
-      "type": "file"
-    },
-    {
-      "path": "public/lope-palette.svg",
-      "accessCount": 1,
-      "lastAccessed": 1775654498544,
-      "type": "file"
-    },
-    {
-      "path": "assets/favicons/code.txt",
-      "accessCount": 1,
-      "lastAccessed": 1775691822790,
-      "type": "file"
-    },
-    {
-      "path": "src/pages/thank-you.astro",
-      "accessCount": 1,
-      "lastAccessed": 1775696196057,
-      "type": "file"
-    },
-    {
-      "path": "src/pages/training.astro",
-      "accessCount": 1,
-      "lastAccessed": 1775696315750,
+      "lastAccessed": 1775742461451,
       "type": "file"
     }
   ],
