@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1775740268467,
+  "lastScanned": 1776099631904,
   "projectRoot": "/Users/al/Studio/projects/lope_website",
   "techStack": {
     "languages": [
@@ -65,7 +65,7 @@
       "path": "assets",
       "purpose": "Static assets",
       "fileCount": 1,
-      "lastAccessed": 1775740268397,
+      "lastAccessed": 1776099631819,
       "keyFiles": [
         "Lope_favicon.svg"
       ]
@@ -74,7 +74,7 @@
       "path": "dist",
       "purpose": "Distribution/build output",
       "fileCount": 44,
-      "lastAccessed": 1775740268404,
+      "lastAccessed": 1776099631820,
       "keyFiles": [
         "404.html",
         "Lope logo dark.png",
@@ -87,7 +87,7 @@
       "path": "public",
       "purpose": "Public files",
       "fileCount": 40,
-      "lastAccessed": 1775740268405,
+      "lastAccessed": 1776099631821,
       "keyFiles": [
         "Lope logo dark.png",
         "Lope logo dark.svg",
@@ -100,14 +100,14 @@
       "path": "src",
       "purpose": "Source code",
       "fileCount": 0,
-      "lastAccessed": 1775740268406,
+      "lastAccessed": 1776099631821,
       "keyFiles": []
     },
     "src/components": {
       "path": "src/components",
       "purpose": "UI components",
       "fileCount": 3,
-      "lastAccessed": 1775740268408,
+      "lastAccessed": 1776099631822,
       "keyFiles": [
         "ContactCTA.astro",
         "Footer.astro",
@@ -118,7 +118,7 @@
       "path": "src/pages",
       "purpose": "Page components",
       "fileCount": 6,
-      "lastAccessed": 1775740268408,
+      "lastAccessed": 1776099631822,
       "keyFiles": [
         "404.astro",
         "implementations.astro",
@@ -129,27 +129,27 @@
   "hotPaths": [
     {
       "path": "src/pages/index.astro",
-      "accessCount": 13,
-      "lastAccessed": 1775742562165,
-      "type": "directory"
-    },
-    {
-      "path": "src/components/Footer.astro",
-      "accessCount": 2,
-      "lastAccessed": 1775741902843,
-      "type": "file"
-    },
-    {
-      "path": "public/og-template.html",
-      "accessCount": 1,
-      "lastAccessed": 1775740322575,
+      "accessCount": 20,
+      "lastAccessed": 1776101636544,
       "type": "file"
     },
     {
       "path": "src/components/Header.astro",
-      "accessCount": 1,
-      "lastAccessed": 1775742461451,
+      "accessCount": 8,
+      "lastAccessed": 1776101141519,
       "type": "file"
+    },
+    {
+      "path": "src/components/Footer.astro",
+      "accessCount": 4,
+      "lastAccessed": 1776100927297,
+      "type": "file"
+    },
+    {
+      "path": "public",
+      "accessCount": 1,
+      "lastAccessed": 1776099768300,
+      "type": "directory"
     }
   ],
   "userDirectives": []

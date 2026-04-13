@@ -1,7 +1,0 @@
-{
-  "tool_name": "mcp__Claude_Preview__preview_console_logs",
-  "tool_input_preview": "{\"serverId\":\"2b4974a6-cce3-4878-a5c7-40ddf83c8ef7\",\"level\":\"error\"}",
-  "error": "Server not found. No running servers for this workspace.",
-  "timestamp": "2026-04-09T13:38:29.085Z",
-  "retry_count": 1
-}

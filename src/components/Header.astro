@@ -5,9 +5,13 @@ interface Props {
 }
 const { darkHero = true, currentPath = '/' } = Astro.props;
 
-const navLinks = [
+const serviceLinks = [
   { href: '/implementations', label: 'AI Agents' },
-  { href: '/training', label: 'Training' },
+  { href: '/training', label: 'Team Training' },
+];
+
+const navLinks = [
+  { href: '/#exfu', label: 'Personal AI Setups' },
 ];
 ---
 
@@ -18,12 +22,44 @@ const navLinks = [
       <img id="logo-light" src="/Lope logo light.svg" alt="LOPE" width="75" height="32" class:list={["h-8 transition-opacity duration-300", darkHero ? "opacity-0 absolute" : "opacity-100"]} />
     </a>
     <nav class="flex items-center gap-6">
+      <!-- Services dropdown -->
+      <div id="services-dropdown" class="relative hidden md:block">
+        <a
+          href="/#whatweneed"
+          id="nav-services"
+          class:list={[
+            "nav-link inline-flex items-center gap-1 text-sm font-medium no-underline transition-colors duration-300 cursor-pointer",
+            darkHero ? "text-surface-400 hover:text-white" : "text-surface-500 hover:text-surface-900",
+          ]}
+        >
+          Services
+          <svg class="w-3.5 h-3.5 transition-transform duration-200" id="services-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div id="services-panel" class="hidden absolute top-full left-1/2 -translate-x-1/2 pt-3">
+          <div class="bg-white rounded-xl shadow-xl border border-surface-100 py-2 min-w-[180px]">
+            {serviceLinks.map(link => (
+              <a
+                href={link.href}
+                class:list={[
+                  "block px-5 py-2.5 text-sm font-medium no-underline transition-colors",
+                  link.href === currentPath
+                    ? "text-primary bg-primary-50"
+                    : "text-surface-700 hover:bg-surface-50 hover:text-primary",
+                ]}
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
       {navLinks.map(link => (
         <a
           href={link.href}
-          id={`nav-${link.label.toLowerCase()}`}
+          id={`nav-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
           class:list={[
-            "hidden md:inline-block text-sm font-medium no-underline transition-colors duration-300",
+            "nav-link hidden md:inline-block text-sm font-medium no-underline transition-colors duration-300",
             link.href === currentPath ? "nav-current" : "",
             link.href === currentPath
               ? (darkHero ? "text-white" : "text-surface-900")
@@ -54,6 +90,21 @@ const navLinks = [
     <!-- Mobile menu panel -->
     <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white border-b border-surface-200 shadow-lg">
       <div class="flex flex-col px-6 py-4 gap-1">
+        <span class="px-4 py-2 text-xs font-semibold text-surface-400 uppercase tracking-wider">Services</span>
+        {serviceLinks.map(link => (
+          <a
+            href={link.href}
+            class:list={[
+              "mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium no-underline transition-colors",
+              link.href === currentPath
+                ? "text-primary bg-primary-50"
+                : "text-surface-700 hover:bg-surface-50 hover:text-surface-900",
+            ]}
+          >
+            {link.label}
+          </a>
+        ))}
+        <div class="h-px bg-surface-100 my-2"></div>
         {navLinks.map(link => (
           <a
             href={link.href}
@@ -83,8 +134,32 @@ const navLinks = [
   const closeIcon = document.getElementById('close-icon')!;
   const menuBtn = document.getElementById('mobile-menu-btn')!;
   const mobileMenu = document.getElementById('mobile-menu')!;
-  const navLinks = document.querySelectorAll<HTMLAnchorElement>('#site-header nav a[id^="nav-"]');
+  const navLinks = document.querySelectorAll<HTMLAnchorElement>('#site-header .nav-link');
   const isDarkHero = header.classList.contains('bg-transparent');
+
+  // Services dropdown
+  const dropdownEl = document.getElementById('services-dropdown')!;
+  const panel = document.getElementById('services-panel')!;
+  const chevron = document.getElementById('services-chevron')!;
+  let closeTimeout: ReturnType<typeof setTimeout>;
+
+  function openDropdown() {
+    clearTimeout(closeTimeout);
+    panel.classList.remove('hidden');
+    chevron.style.transform = 'rotate(180deg)';
+  }
+  function closeDropdown() {
+    closeTimeout = setTimeout(() => {
+      panel.classList.add('hidden');
+      chevron.style.transform = '';
+    }, 150);
+  }
+
+  dropdownEl.addEventListener('mouseenter', openDropdown);
+  dropdownEl.addEventListener('mouseleave', closeDropdown);
+  // Keep open when hovering panel
+  panel.addEventListener('mouseenter', openDropdown);
+  panel.addEventListener('mouseleave', closeDropdown);
 
   // Mobile menu toggle
   menuBtn.addEventListener('click', () => {
